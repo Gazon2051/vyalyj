@@ -1,0 +1,22 @@
+modLoader="javafml"
+loaderVersion="[31,)"
+
+[[mods]]
+modId="ksykek"
+version="0.0.3"
+displayName="Ksykek"
+credits="LOLor Horror Mod"
+displayURL="https://github.com/Gazon2051"
+logoFile="logo.png"
+authors="Gazon2051"
+
+[[dependencies.ksykek]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.15.2]"
+    ordering="NONE"
+    side="BOTH"
+
+
+
+

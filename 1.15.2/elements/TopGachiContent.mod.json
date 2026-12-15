@@ -1,0 +1,17 @@
+{
+  "_fv": 24,
+  "_type": "musicdisc",
+  "definition": {
+    "texture": "music_disc_rv",
+    "name": "Music Disk",
+    "description": "Dead Blonde - Right 9ka",
+    "creativeTab": {
+      "value": "MISC"
+    },
+    "music": {
+      "value": "CUSTOM:dead_blonde_right_9ka"
+    },
+    "specialInfo": [],
+    "hasGlow": false
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "id_map": {},
+  "mod_elements": [
+    {
+      "name": "PotatoDirt",
+      "type": "block",
+      "sortid": 1,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "potato_dirt"
+    },
+    {
+      "name": "PotatoDirtDrop",
+      "type": "loottable",
+      "sortid": 2,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "potato_dirt_drop"
+    },
+    {
+      "name": "TopGachiContent",
+      "type": "musicdisc",
+      "sortid": 3,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "top_gachi_content"
+    },
+    {
+      "name": "Artemka",
+      "type": "painting",
+      "sortid": 4,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "artemka"
+    },
+    {
+      "name": "Artemka2",
+      "type": "painting",
+      "sortid": 5,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "artemka_2"
+    },
+    {
+      "name": "Sosyn",
+      "type": "livingentity",
+      "sortid": 6,
+      "compiles": true,
+      "locked_code": false,
+      "ids": {},
+      "registry_name": "sosyn"
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [
+    {
+      "name": "dead_blonde_right_9ka",
+      "files": [
+        "dbrv"
+      ],
+      "category": "record",
+      "subtitle": "Dead Blonde - Right 9ka"
+    },
+    {
+      "name": "sosun_idle",
+      "files": [
+        "sosyn_idle"
+      ],
+      "category": "neutral",
+      "subtitle": ""
+    }
+  ],
+  "language_map": {
+    "ru_ru": {
+      "subtitles.sosun_idle": "",
+      "subtitles.dead_blonde_right_9ka": "Dead Blonde - Right 9ka",
+      "item.ksykek.top_gachi_content": "Пластинка",
+      "item.ksykek.sosyn_spawn_egg": "Sosyn Spawn Egg",
+      "block.ksykek.potato_dirt": "Блок картошки",
+      "item.ksykek.top_gachi_content.desc": "Dead Blonde - Right 9ka",
+      "entity.ksykek.sosyn": "Sosyn"
+    },
+    "en_us": {
+      "subtitles.sosun_idle": "",
+      "subtitles.dead_blonde_right_9ka": "Dead Blonde - Right 9ka",
+      "item.ksykek.top_gachi_content": "Music Disc",
+      "item.ksykek.sosyn_spawn_egg": "Sosyn Spawn Egg",
+      "block.ksykek.potato_dirt": "Block of potatoes",
+      "item.ksykek.top_gachi_content.desc": "Dead Blonde - Right 9ka",
+      "entity.ksykek.sosyn": "Sosyn"
+    }
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "ksykek",
+    "modName": "Ksykek",
+    "version": "0.0.3",
+    "author": "Gazon2051",
+    "websiteURL": "https://github.com/Gazon2051",
+    "license": "MIT License",
+    "disableForgeVersionCheck": true,
+    "serverSideOnly": false,
+    "modPicture": "lol",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "forge-1.15.2",
+    "credits": "LOLor Horror Mod",
+    "modElementsPackage": "kek.gazon2051.ksykek",
+    "lockBaseModFiles": false
+  },
+  "mcreatorVersion": 202100236710
+}

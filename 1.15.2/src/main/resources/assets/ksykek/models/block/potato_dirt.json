@@ -1,0 +1,10 @@
+{
+  "parent": "block/grass_block",
+  "textures": {
+    "bottom": "ksykek:blocks/potato_main",
+    "top": "ksykek:blocks/potato_upper",
+    "side": "ksykek:blocks/potato_main",
+    "overlay": "ksykek:blocks/potato_side",
+    "particle": "ksykek:blocks/potato_main"
+  }
+}

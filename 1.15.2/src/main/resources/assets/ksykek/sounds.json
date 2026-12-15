@@ -1,0 +1,21 @@
+{
+  "dead_blonde_right_9ka": {
+    "category": "record",
+    "subtitle": "subtitles.dead_blonde_right_9ka",
+    "sounds": [
+      {
+        "name": "ksykek:dbrv",
+        "stream": true
+      }
+    ]
+  },
+  "sosun_idle": {
+    "category": "neutral",
+    "sounds": [
+      {
+        "name": "ksykek:sosyn_idle",
+        "stream": false
+      }
+    ]
+  }
+}

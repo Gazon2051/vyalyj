@@ -1,0 +1,15 @@
+{
+	"required": true,
+	"package": "vyalyj.vyalyj.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"mixins": [
+		"CreeperMixin",
+		"VillagerMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}
